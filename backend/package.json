@@ -231,7 +231,7 @@
     "axios-retry": "^4.0.0",
     "bcrypt": "^6.0.0",
     "botbuilder": "^4.23.2",
-    "bullmq": "^5.81.5",
+    "bullmq": "^6.9.0",
     "cassandra-driver": "^4.10.0",
     "connect-redis": "^7.1.1",
     "cron-parser": "^5.5.0",
