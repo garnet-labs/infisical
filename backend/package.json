@@ -305,7 +305,7 @@
     "smee-client": "^2.0.0",
     "snowflake-sdk": "^3.4.0",
     "ssh2": "^1.17.0",
-    "tedious": "~20.2.3",
+    "tedious": "~20.4.1",
     "tsyringe": "^4.10.0",
     "tweetnacl": "^1.0.3",
     "tweetnacl-util": "^0.15.1",
